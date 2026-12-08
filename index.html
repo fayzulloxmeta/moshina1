@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Turbo Sayohat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+
+<div id="menu" class="scr">
+  <h1>TURBO <span>SAYOHAT</span></h1>
+  <div class="pill">🪙 <b class="cn">0</b></div>
+  <div class="btns">
+    <button data-m="race">🏁 Poyga</button>
+    <button data-m="free">🌆 Sayohat</button>
+    <button data-m="park">🅿️ Parkovka</button>
+    <button data-m="garage">🔧 Garaj</button>
+    <button id="bonus">🎁 Kunlik bonus</button>
+  </div>
+  <div class="btns sm">
+    <button id="oDay">☀️ Kunduz</button>
+    <button id="oWx">🌦 Ochiq</button>
+    <button id="oMus">🎵 Musiqa: ON</button>
+    <button id="oSnd">🔊 Ovoz: ON</button>
+  </div>
+  <p class="hint">W/S gaz-tormoz · A/D burilish · SPACE qo‘l tormozi · SHIFT nitro · C kamera · H signal · E tushish/chiqish · T kun/tun · R ob-havo · ESC menyu</p>
+</div>
+
+<div id="levels" class="scr hide">
+  <h2>Parkovka topshiriqlari</h2>
+  <div id="lvgrid"></div>
+  <button class="back">⬅ Orqaga</button>
+</div>
+
+<div id="garage" class="scr hide">
+  <div class="tp"><button class="back">⬅ Menyu</button><div class="pill">🪙 <b class="cn">0</b></div></div>
+  <div id="gcar"><button id="gprev">◀</button><div><h2 id="gname"></h2><div id="gstat"></div></div><button id="gnext">▶</button></div>
+  <div id="gopt"></div>
+</div>
+
+<div id="hud" class="hide">
+  <div class="tp">
+    <div class="pill">🪙 <b class="cn">0</b> <small id="gain"></small></div>
+    <div class="pill" id="info"></div>
+    <button id="mbtn">☰</button>
+  </div>
+  <canvas id="mini" width="140" height="140"></canvas>
+  <div class="bt">
+    <div id="spd">0</div><small>km/h</small>
+    <div class="bar"><i id="nb"></i></div>
+    <div class="bar f"><i id="fb"></i></div>
+  </div>
+  <div id="toast"></div>
+</div>
+
+<div id="res" class="scr hide">
+  <h2 id="rt"></h2>
+  <div id="rb"></div>
+  <div class="btns"><button id="rok">Davom etish</button><button id="rmenu">Menyu</button></div>
+</div>
+
+<div id="touch" class="hide">
+  <div class="tl"><button data-k="l">◀</button><button data-k="r">▶</button></div>
+  <div class="tm"><button id="tcam">📷</button><button id="thorn">📯</button><button id="tex">🚪</button></div>
+  <div class="tr"><button data-k="nit">N2O</button><button data-k="br">⏹</button><button data-k="gas">▲</button></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
